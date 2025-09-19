@@ -1,0 +1,38 @@
+Created: 2025-09-18 (TV)
+
+- This project is for an application that can be hosted from a virtual lab. 
+- Whether this lab is from a RaspberryPI, or from a virtual machine hosted on a homelab, it should be able to run 24/7.
+- This entire project is created WITHOUT AI.
+- AI will be used as a resource, but all code is written from my fingertips.
+- This should hopefully take me out of tutorial hell.
+- This project should include some type of front-end user interface that they can interact with.
+
+
+100% Features:
+- Song queue
+- Song art
+- Current time
+- Play, Pause, Stop
+- Next, Previous
+- Seek bar
+- Volume control (mute too)
+- Load local audio files (MP3, WAV, FLAC)
+- Track duration and current time
+- Shuffle
+- Repeat (track/ playlist)
+- Light/dark mode (add more colors later)
+- Favoriting
+- Search
+- Home
+- Library
+- Profile Picture (if login functionality is used)
+- Create, edit, remove a playlist
+
+Possible Features:
+- Lyrics fetcher
+- Mini player mode
+- Keyboard shortcuts
+- Sleep timer
+- Play count tracking
+- Listening history
+- Profiles or login systems
